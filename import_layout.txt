@@ -1,0 +1,12 @@
+raw_zip_import/
+  Exact HDL and simulation files extracted from the zip, grouped by original Vivado project.
+
+implementations/
+  aoig/
+  mig/
+  mmig/
+    Each implementation folder contains normalized benchmark-specific HDL so the variants are easier to read.
+
+reference/
+  ascon/
+    Imported as a reference block because it was present in the zip but not split into AOIG/MIG/mMIG variants.

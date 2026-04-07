@@ -1,0 +1,16 @@
+.Xil/
+__pycache__/
+*.pyc
+*.jou
+*.log
+*.str
+*.pb
+
+artifacts/
+generated/
+runs/
+
+clockInfo.txt
+scripts/clockInfo.txt
+
+/tmp/
