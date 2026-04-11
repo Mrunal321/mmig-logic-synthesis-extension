@@ -5,7 +5,7 @@ This repository contains the code, organized HDL sources, and evaluation flows u
 The workspace is organized around three tasks:
 
 1. preserve and normalize the original HDL sources,
-2. reproduce the conference-era baseline results,
+2. reproduce the ISVLSI-conferebce baseline results,
 3. generate and evaluate the broader benchmark suite used in the extension study.
 
 ## Repository layout
