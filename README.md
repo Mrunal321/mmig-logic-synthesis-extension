@@ -1,4 +1,4 @@
-# mMIG Logic Synthesis Extension
+# mMIG Logic Synthesis Extension - (ISVLSI Extension)- 2026
 
 This repository contains the code, organized HDL sources, and evaluation flows used for the extension of the mMIG logic-synthesis study.
 
