@@ -1,4 +1,4 @@
-# ISVLSI Extension Workspace
+# mMIG-Vivado-results-reproduction (ISVLSI-Extension)
 
 Use `scripts/import_old_zip_sources.sh` to import the HDL from the old Vivado zip and rebuild the organized source tree.
 
